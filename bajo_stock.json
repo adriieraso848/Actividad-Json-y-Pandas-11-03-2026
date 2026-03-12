@@ -1,0 +1,17 @@
+[
+    {
+        "producto": "Perro caliente",
+        "precio": 8000,
+        "cantidad": 4
+    },
+    {
+        "producto": "Pizza familiar",
+        "precio": 32000,
+        "cantidad": 3
+    },
+    {
+        "producto": "Sandwich mixto",
+        "precio": 12000,
+        "cantidad": 4
+    }
+]

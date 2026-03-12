@@ -1,0 +1,7 @@
+[
+ {"vendedor":"Ana","mes":"Enero","ventas":5000},
+ {"vendedor":"Luis","mes":"Enero","ventas":7000},
+ {"vendedor":"Ana","mes":"Febrero","ventas":6000},
+ {"vendedor":"Luis","mes":"Febrero","ventas":8000},
+ {"vendedor":"Carlos","mes":"Enero","ventas":9000}
+]

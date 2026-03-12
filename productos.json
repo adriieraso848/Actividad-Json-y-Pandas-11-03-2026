@@ -1,0 +1,22 @@
+[
+  {"producto": "Hamburguesa sencilla", "precio": 12000, "cantidad": 10},
+  {"producto": "Hamburguesa doble", "precio": 16000, "cantidad": 7},
+  {"producto": "Perro caliente", "precio": 8000, "cantidad": 4},
+  {"producto": "Pizza personal", "precio": 15000, "cantidad": 6},
+  {"producto": "Pizza familiar", "precio": 32000, "cantidad": 3},
+  {"producto": "Papas fritas pequeñas", "precio": 5000, "cantidad": 12},
+  {"producto": "Papas fritas grandes", "precio": 8000, "cantidad": 9},
+  {"producto": "Gaseosa pequeña", "precio": 3000, "cantidad": 20},
+  {"producto": "Gaseosa grande", "precio": 5000, "cantidad": 15},
+  {"producto": "Jugo natural", "precio": 6000, "cantidad": 8},
+  {"producto": "Malteada", "precio": 9000, "cantidad": 5},
+  {"producto": "Arepa con queso", "precio": 7000, "cantidad": 11},
+  {"producto": "Empanada", "precio": 2500, "cantidad": 18},
+  {"producto": "Salchipapas", "precio": 14000, "cantidad": 6},
+  {"producto": "Nuggets de pollo", "precio": 11000, "cantidad": 7},
+  {"producto": "Sandwich de pollo", "precio": 13000, "cantidad": 5},
+  {"producto": "Sandwich mixto", "precio": 12000, "cantidad": 4},
+  {"producto": "Agua mineral", "precio": 2500, "cantidad": 14},
+  {"producto": "Helado", "precio": 4000, "cantidad": 9},
+  {"producto": "Brownie", "precio": 3500, "cantidad": 6}
+]

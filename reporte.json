@@ -1,0 +1,32 @@
+[
+    {
+        "nombre":"Ana",
+        "edad":20,
+        "ciudad":"Bogota"
+    },
+    {
+        "nombre":"Luis",
+        "edad":25,
+        "ciudad":"Cali"
+    },
+    {
+        "nombre":"Maria",
+        "edad":22,
+        "ciudad":"Medellin"
+    },
+    {
+        "nombre":"Emma",
+        "edad":22,
+        "ciudad":"Popay\u00e1n"
+    },
+    {
+        "nombre":"Emma",
+        "edad":22,
+        "ciudad":"Popay\u00e1n"
+    },
+    {
+        "nombre":"Emma",
+        "edad":22,
+        "ciudad":"Popayan"
+    }
+]
